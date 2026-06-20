@@ -34,8 +34,8 @@ export default function Home() {
             <div className="text-xs md:text-sm font-semibold uppercase tracking-wider text-white/80 mt-2">Hours per week</div>
           </div>
           <div className="text-center text-white">
-            <div className="font-serif text-4xl md:text-[3rem] leading-none">0</div>
-            <div className="text-xs md:text-sm font-semibold uppercase tracking-wider text-white/80 mt-2">Sunday pharmacies</div>
+            <div className="font-serif text-4xl md:text-[3rem] leading-none">7 days</div>
+            <div className="text-xs md:text-sm font-semibold uppercase tracking-wider text-white/80 mt-2 leading-snug">Including bank holidays</div>
           </div>
           <div className="text-center text-white">
             <div className="font-serif text-4xl md:text-[3rem] leading-none">1.8m</div>
@@ -102,7 +102,7 @@ export default function Home() {
           </div>
 
           <div className="bg-[#FEF5E4] border-l-4 border-[#E8A020] rounded-r-md p-5 md:p-6 mt-8 text-sm md:text-base text-gray-700 leading-relaxed shadow-sm">
-            <strong className="text-[#0D2B45]">Bank Holiday cover:</strong> Nearest pharmacy open 2 hours on Good Friday, closed Easter Monday — directing patients to a pharmacy in Strood, 3.8 miles on foot. OH Pharma open 10:00–18:00 all Bank Holidays.
+            OH Pharma would be open 10:00–18:00 on all Bank Holidays — ensuring patients in the Chatham area have access to pharmaceutical services on days when local provision is otherwise unavailable.
           </div>
         </div>
       </div>
@@ -204,7 +204,7 @@ export default function Home() {
               </div>
               <div className="bg-white/10 rounded-lg p-5 md:p-6">
                 <div className="text-base md:text-lg font-semibold text-white mb-2">Prescribe on the spot</div>
-                <div className="text-sm md:text-base text-white/70 leading-relaxed">No A&amp;E visit needed for suitable conditions</div>
+                <div className="text-sm md:text-base text-white/70 leading-relaxed">For suitable conditions, patients can be assessed and treated at the pharmacy — without a GP appointment or an A&amp;E visit.</div>
               </div>
               <div className="bg-white/10 rounded-lg p-5 md:p-6">
                 <div className="text-base md:text-lg font-semibold text-white mb-2">Reduces urgent care pressure</div>
