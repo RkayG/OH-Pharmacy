@@ -68,16 +68,16 @@ export default function Home() {
               <div className="bg-[#0D2B45] text-white py-3 px-5 text-sm font-semibold tracking-wider uppercase">OH Pharma — proposed</div>
               <div className="p-5 md:p-6">
                 <div className="flex justify-between py-3 border-b border-gray-100 text-sm md:text-base">
-                  <span className="text-gray-600 font-medium">Mon – Fri</span><span className="text-[#0E7C7B] font-semibold font-mono">09:00 – 20:00</span>
+                  <span className="text-gray-600 font-medium">Mon – Fri</span><span className="text-[#0E7C7B] font-semibold font-mono">08:30 – 20:00</span>
                 </div>
                 <div className="flex justify-between py-3 border-b border-gray-100 text-sm md:text-base">
-                  <span className="text-gray-600 font-medium">Saturday</span><span className="text-[#0E7C7B] font-semibold font-mono">09:00 – 20:00</span>
+                  <span className="text-gray-600 font-medium">Saturday</span><span className="text-[#0E7C7B] font-semibold font-mono">08:30 – 18:30</span>
                 </div>
                 <div className="flex justify-between py-3 border-b border-gray-100 text-sm md:text-base">
-                  <span className="text-gray-600 font-medium">Sunday</span><span className="text-[#0E7C7B] font-semibold font-mono">10:00 – 18:00</span>
+                  <span className="text-gray-600 font-medium">Sunday</span><span className="text-[#0E7C7B] font-semibold font-mono">10:00 – 17:30</span>
                 </div>
                 <div className="flex justify-between py-3 text-sm md:text-base">
-                  <span className="text-gray-600 font-medium">Bank Holidays</span><span className="text-[#0E7C7B] font-semibold font-mono">10:00 – 18:00</span>
+                  <span className="text-gray-600 font-medium">Bank Holidays</span><span className="text-[#0E7C7B] font-semibold font-mono">10:00 – 17:00</span>
                 </div>
               </div>
             </div>
@@ -102,7 +102,7 @@ export default function Home() {
           </div>
 
           <div className="bg-[#FEF5E4] border-l-4 border-[#E8A020] rounded-r-md p-5 md:p-6 mt-8 text-sm md:text-base text-gray-700 leading-relaxed shadow-sm">
-            OH Pharma would be open 10:00–18:00 on all Bank Holidays — ensuring patients in the Chatham area have access to pharmaceutical services on days when local provision is otherwise unavailable.
+            OH Pharma would be open 10:00–17:00 on all Bank Holidays — ensuring patients in the Chatham area have access to pharmaceutical services on days when local provision is otherwise unavailable.
           </div>
         </div>
       </div>
