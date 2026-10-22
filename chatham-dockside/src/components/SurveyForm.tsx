@@ -100,6 +100,8 @@ export default function SurveyForm() {
           <option value="Yes — significantly" style={{ color: '#0D2B45' }}>Yes — significantly</option>
           <option value="Yes — it would be convenient" style={{ color: '#0D2B45' }}>Yes — it would be convenient</option>
           <option value="Possibly" style={{ color: '#0D2B45' }}>Possibly</option>
+          <option value="No" style={{ color: '#0D2B45' }}>No</option>
+         
         </select>
       </div>
       
