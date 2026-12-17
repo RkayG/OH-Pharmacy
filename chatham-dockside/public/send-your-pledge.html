@@ -49,7 +49,6 @@ small{font-size:14px;display:block}
 <p></p><label class="t"><input type="checkbox" id="rev"><span>I have reviewed the full application, not only the summary on this page</span></label></section>
 <section class="b soft"><h2>Send your pledge</h2>
 <p>Read it through below first. Nothing is sent until you press send in your own email.</p>
-<label class="t"><input type="checkbox" id="conf"><span>I have deleted everything that does not apply. What is left is true for me, or for a family member, friend or neighbour.</span></label>
 <div class="go"><a class="p" id="mail" href="mailto:nhsr.appeals@nhs.net">Open in my email app</a><button class="s" id="copy" type="button">Copy the email text</button></div>
 <p id="msg" role="status"></p>
 <p>If your email app does not open, copy the text, start a new email and use these details:</p>
@@ -65,7 +64,7 @@ const G={
 g1:['have needed a pharmacy in the evening or at the weekend and could not find one open within reach.','have gone without medicine or advice, or waited longer for it, because no open pharmacy was within reach.','have used 111, a GP, urgent care or A&E for something a pharmacist could have dealt with.','work, study or care for someone during normal pharmacy hours.','do not drive, or find the journey to our current pharmacy difficult.','need medicine or face-to-face advice the same day, which an online pharmacy cannot give.'],
 g2:['age','a disability or long-term condition','pregnancy or a new baby','language or communication needs linked to race or nationality'],
 g3:['cannot get this in one visit at any pharmacy we use.','have had to make several trips or appointments for one health problem.','would benefit greatly from being assessed, prescribed for and given medicine in one visit.']};
-for(const g in G)G[g].forEach((s,i)=>{const l=document.createElement('button');l.type='button';l.className='d';l.id=g+'-'+i;l.setAttribute('aria-pressed','false');l.setAttribute('aria-label','Delete: '+s);const t=document.createElement('span');t.textContent=s;const c=document.createElement('b');c.textContent='Delete';l.append(t,c);l.onclick=()=>{const x=l.getAttribute('aria-pressed')!=='true';l.setAttribute('aria-pressed',x);c.textContent=x?'Undo':'Delete';$('conf').checked=false;$('msg').textContent='';draw()};$(g).append(l)});
+for(const g in G)G[g].forEach((s,i)=>{const l=document.createElement('button');l.type='button';l.className='d';l.id=g+'-'+i;l.setAttribute('aria-pressed','false');l.setAttribute('aria-label','Delete: '+s);const t=document.createElement('span');t.textContent=s;const c=document.createElement('b');c.textContent='Delete';l.append(t,c);l.onclick=()=>{const x=l.getAttribute('aria-pressed')!=='true';l.setAttribute('aria-pressed',x);c.textContent=x?'Undo':'Delete';$('msg').textContent='';draw()};$(g).append(l)});
 const pick=g=>G[g].filter((s,i)=>$(g+'-'+i).getAttribute('aria-pressed')!=='true').map(s=>'- '+s).join('\n');
 const build=()=>{
 const a=pick('g1'),b=pick('g2'),c=pick('g3'),x=$('exp').value.trim(),o=[];
@@ -85,7 +84,7 @@ o.push('My pledge',($('rev').checked?'I have reviewed the application':'I have r
 return o.join('\n\n')};
 const E=encodeURIComponent;
 const draw=()=>{const t=build();$('out').textContent=t;$('mail').href='mailto:nhsr.appeals@nhs.net?cc=admin@ohpharma.co.uk&subject='+E(SUB)+'&body='+E(t.replace(/\n/g,'\r\n'))};
-const ok=()=>{for(const [i,w] of [['nm','full name'],['pc','postcode']])if(!$(i).value.trim()){$('msg').textContent='Please add your '+w+' first.';$(i).focus();return false}if(!$('conf').checked){$('msg').textContent='Please delete what does not apply, then tick the box to confirm.';$('conf').focus();return false}return true};
+const ok=()=>{for(const [i,w] of [['nm','full name'],['pc','postcode']])if(!$(i).value.trim()){$('msg').textContent='Please add your '+w+' first.';$(i).focus();return false}return true};
 $('sub').textContent=SUB;
 document.addEventListener('input',()=>{$('msg').textContent='';draw()});
 $('mail').addEventListener('click',e=>{if(!ok())e.preventDefault();else $('msg').textContent='If your email app did not open, use “Copy the email text”.'});
