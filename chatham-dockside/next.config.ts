@@ -4,8 +4,8 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       {
-        source: "/send-an-appeal",
-        destination: "/send-an-appeal.html",
+        source: "/send-your-pledge",
+        destination: "/send-your-pledge.html",
       },
     ];
   },
