@@ -88,7 +88,7 @@ const ok=()=>{for(const [i,w] of [['nm','full name'],['pc','postcode']])if(!$(i)
 $('sub').textContent=SUB;
 document.addEventListener('input',()=>{$('msg').textContent='';draw()});
 $('mail').addEventListener('click',e=>{if(!ok())e.preventDefault();else $('msg').textContent='If your email app did not open, use “Copy the email text”.'});
-$('copy').addEventListener('click',async()=>{if(!ok())return;try{await navigator.clipboard.writeText(build());$('msg').textContent='Copied. Paste it into a new email.'}catch{const r=document.createRange();r.selectNodeContents($('out'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('msg').textContent='The text is selected below. Press and hold it, then choose Copy.'}});
+$('copy').addEventListener('click',async()=>{if(!ok())return;try{await navigator.clipboard.writeText(build());$('msg').textContent='Copied. Paste it into a new email.'}catch{const r=document.createRange();r.selectNodeContents($('out'));const s=getSelection();s.removeAllRanges();s.addRange(r);try{if(document.execCommand('copy')){$('msg').textContent='Copied. Paste it into a new email.';return}}catch{}$('msg').textContent='The text is selected below. Press and hold it, then choose Copy.'}});
 draw();
 }
 </script></body></html>
