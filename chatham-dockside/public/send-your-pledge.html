@@ -27,7 +27,8 @@ textarea{min-height:130px;resize:vertical}textarea::placeholder{color:#4d4600}
 .go>*{flex:1 1 220px;min-height:56px;display:flex;align-items:center;justify-content:center;font:700 18px "Hanken Grotesk",system-ui,sans-serif;border-radius:10px;border:2px solid var(--teal);cursor:pointer;text-decoration:none;text-align:center;padding:10px}
 .p{background:var(--teal);color:#fff}.s{background:var(--bg);color:var(--ink)}
 #msg{font-weight:600;min-height:1.5em}
-#out{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:16px;font-size:16px;user-select:text}
+#out{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:16px;font-size:16px;user-select:text;margin-top:8px}
+details summary{cursor:pointer;font-weight:700;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--bg)}
 dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:0 0 14px}dt{font-weight:600}dd{margin:0;overflow-wrap:anywhere}
 small{font-size:14px;display:block}
 </style></head><body>
@@ -53,7 +54,7 @@ small{font-size:14px;display:block}
 <p id="msg" role="status"></p>
 <p>If your email app does not open, copy the text, start a new email and use these details:</p>
 <dl><dt>To</dt><dd>nhsr.appeals@nhs.net</dd><dt>Cc</dt><dd>admin@ohpharma.co.uk</dd><dt>Subject</dt><dd id="sub"></dd></dl>
-<div id="out" tabindex="0" aria-label="Your email"></div></section>
+<details><summary>Preview email</summary><div id="out" tabindex="0" aria-label="Your email"></div></details></section>
 <footer class="b"><small>This page is run by OH Pharma Limited, the applicant. It is not an NHS website. The page does not save what you enter. Your email goes to NHS Resolution with a copy to OH Pharma Limited, and may be shared with others involved in the appeal, so include only health details you are happy to share.</small></footer>
 <script>
 {
